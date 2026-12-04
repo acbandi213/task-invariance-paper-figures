@@ -1,0 +1,8 @@
+_check/
+paper_figures/figures/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.pyc
+figures/
+._*

@@ -1,0 +1,9 @@
+# Exact environment the reference figures were produced with (macOS, Apple silicon).
+name: paper-figures
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.5
+  - pip
+  - pip:
+      - -r requirements.lock.txt

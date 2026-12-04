@@ -1,0 +1,147 @@
+{
+  "figure": "figure_2",
+  "source": "Generalization_main_figures_v4.pdf page 2",
+  "page": {
+    "width": 612.0,
+    "height": 792.0
+  },
+  "panels": {
+    "a": {
+      "label": {"text": "a", "x": 100.77, "y": 158.9, "origin": [100.77, 171.02], "size": 11.45},
+      "kind": "schematic",
+      "content": [114.5, 168.5, 163.6, 100.0],
+      "n_elements": 46
+    },
+    "b": {
+      "label": {"text": "b", "x": 290.99, "y": 158.9, "origin": [290.99, 171.02], "size": 11.45},
+      "kind": "schematic",
+      "content": [300.7, 168.5, 196.1, 97.2],
+      "n_elements": 569
+    },
+    "c": {
+      "label": {"text": "c", "x": 100.77, "y": 279.86, "origin": [100.77, 291.98], "size": 11.45},
+      "kind": "svg",
+      "content": [103.7, 295.6, 188.8, 74.0],
+      "n_elements": 167,
+      "parts": [
+        {"file": "fig2_c_*.svg", "box": [78.3, 279.6, 227.3, 99.9], "how": "fixed canvas (.ai plot areas + margins)", "fixed": true}
+      ],
+      "axes": [
+        [112.3, 295.6, 101.1, 59.9],
+        [226.7, 295.6, 68.9, 59.9]
+      ],
+      "canvas": [78.3, 279.6, 227.3, 99.9]
+    },
+    "d": {
+      "label": {"text": "d", "x": 292.21, "y": 279.86, "origin": [292.21, 291.98], "size": 11.45},
+      "kind": "svg",
+      "content": [281.2, 284.1, 220.8, 85.5],
+      "n_elements": 294,
+      "parts": [
+        {"file": "fig2_d_*.svg", "box": [275.0, 279.6, 241.1, 99.9], "how": "fixed canvas (.ai plot areas + margins)", "fixed": true}
+      ],
+      "axes": [
+        [309.0, 295.6, 91.9, 59.9],
+        [414.2, 295.6, 91.9, 59.9]
+      ],
+      "canvas": [275.0, 279.6, 241.1, 99.9]
+    },
+    "e": {
+      "label": {"text": "e", "x": 100.78, "y": 372.9, "origin": [100.78, 385.02], "size": 11.45},
+      "kind": "svg",
+      "content": [104.7, 381.2, 185.3, 67.2],
+      "n_elements": 225,
+      "parts": [
+        {"file": "fig2_e_*.svg", "box": [97.3, 377.2, 212.6, 74.4], "how": "fixed canvas (.ai plot areas + margins)", "fixed": true}
+      ],
+      "axes": [
+        [131.3, 393.2, 78.8, 34.4],
+        [221.1, 393.2, 78.8, 34.4]
+      ],
+      "canvas": [97.3, 377.2, 212.6, 74.4]
+    },
+    "f": {
+      "label": {"text": "f", "x": 293.73, "y": 372.9, "origin": [293.73, 385.02], "size": 11.45},
+      "kind": "svg",
+      "content": [284.1, 380.4, 211.6, 69.2],
+      "n_elements": 303,
+      "parts": [
+        {"file": "fig2_f_*.svg", "box": [303.7, 365.7, 211.0, 90.3], "how": "fixed canvas (.ai plot areas + margins)", "fixed": true}
+      ],
+      "axes": [
+        [337.7, 381.7, 66.1, 50.3],
+        [438.6, 381.7, 66.1, 50.3]
+      ],
+      "canvas": [303.7, 365.7, 211.0, 90.3]
+    },
+    "g": {
+      "label": {"text": "g", "x": 100.48, "y": 465.24, "origin": [100.48, 477.36], "size": 11.45},
+      "kind": "svg",
+      "content": [104.0, 481.5, 188.1, 74.7],
+      "n_elements": 160,
+      "parts": [
+        {"file": "fig2_g_*.svg", "box": [78.6, 465.5, 226.7, 95.4], "how": "fixed canvas (.ai plot areas + margins)", "fixed": true}
+      ],
+      "axes": [
+        [112.6, 481.5, 100.4, 55.4],
+        [226.8, 481.5, 68.5, 55.4]
+      ],
+      "canvas": [78.6, 465.5, 226.7, 95.4]
+    },
+    "h": {
+      "label": {"text": "h", "x": 292.22, "y": 465.24, "origin": [292.22, 477.36], "size": 11.45},
+      "kind": "svg",
+      "content": [282.5, 470.6, 223.2, 85.6],
+      "n_elements": 290,
+      "parts": [
+        {"file": "fig2_h_*.svg", "box": [275.0, 465.5, 240.3, 95.4], "how": "fixed canvas (.ai plot areas + margins)", "fixed": true}
+      ],
+      "hand_corrected": true,
+      "axes": [
+        [309.0, 481.5, 91.3, 55.4],
+        [414.0, 481.5, 91.3, 55.4]
+      ],
+      "canvas": [275.0, 465.5, 240.3, 95.4]
+    },
+    "i": {
+      "label": {"text": "i", "x": 102.31, "y": 558.29, "origin": [102.31, 570.41], "size": 11.45},
+      "kind": "svg",
+      "content": [104.7, 570.1, 196.3, 67.2],
+      "n_elements": 215,
+      "parts": [
+        {"file": "fig2_i_*.svg", "box": [100.0, 566.1, 209.9, 74.4], "how": "fixed canvas (.ai plot areas + margins)", "fixed": true}
+      ],
+      "axes": [
+        [134.0, 582.1, 77.4, 34.4],
+        [222.5, 582.1, 77.4, 34.4]
+      ],
+      "canvas": [100.0, 566.1, 209.9, 74.4]
+    },
+    "j": {
+      "label": {"text": "j", "x": 294.04, "y": 558.29, "origin": [294.04, 570.41], "size": 11.45},
+      "kind": "svg",
+      "content": [283.1, 570.3, 212.6, 68.2],
+      "n_elements": 235,
+      "parts": [
+        {"file": "fig2_j_*.svg", "box": [303.7, 554.7, 211.0, 90.3], "how": "fixed canvas (.ai plot areas + margins)", "fixed": true}
+      ],
+      "axes": [
+        [337.7, 570.7, 66.1, 50.3],
+        [438.6, 570.7, 66.1, 50.3]
+      ],
+      "canvas": [303.7, 554.7, 211.0, 90.3]
+    }
+  },
+  "extras": {
+    "rules": [
+      {"x0": 104.3, "x1": 284.3, "y": 275.89, "width": 1.0, "color": "#030505"},
+      {"x0": 324.41, "x1": 504.41, "y": 275.37, "width": 1.0, "color": "#030505"},
+      {"x0": 105.17, "x1": 285.17, "y": 461.4, "width": 1.0, "color": "#030505"},
+      {"x0": 325.29, "x1": 505.29, "y": 460.88, "width": 1.0, "color": "#030505"}
+    ],
+    "text": [
+      {"text": "Mouse", "origin": [294.72, 276.77], "size": 7.0, "bold": false, "color": "#231f20", "font": "ArialMT"},
+      {"text": "Monkey", "origin": [291.7, 462.27], "size": 7.0, "bold": false, "color": "#231f20", "font": "ArialMT"}
+    ]
+  }
+}
