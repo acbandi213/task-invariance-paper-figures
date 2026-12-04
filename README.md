@@ -1,7 +1,7 @@
 # Paper figure code
 
 One notebook per figure in `paper_figures/`, plus every module the notebooks use, exported from the analysis repository at
-commit `86297b629ed2`. The data is not in this repository: it is in the `paper_data` folder this code was shipped with.
+commit `893a01bc612a`. The data is not in this repository: it is in the `paper_data` folder this code was shipped with.
 
 ## Setup (Mac with Apple silicon)
 
